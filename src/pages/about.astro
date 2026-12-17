@@ -1,0 +1,328 @@
+
+---
+const title = "About | CipherNorth";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="About CipherNorth — an independent cybersecurity research and engineering initiative." />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">CIPHER<span>NORTH</span><i>.</i></a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/projects">Projects</a>
+        <a href="/research">Research</a>
+        <a href="/about" class="active">About</a>
+        <a href="mailto:contact@ciphernorth.com">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">01 / ABOUT CIPHERNORTH</p>
+        <h1>Curiosity.<br /><span>Discipline.</span><br />Evidence.</h1>
+        <p class="hero-copy">
+          CipherNorth is an independent cybersecurity research and engineering
+          initiative focused on understanding adversary behavior, building
+          practical security tools, and validating ideas through controlled
+          experimentation.
+        </p>
+      </section>
+
+      <section class="section">
+        <p class="eyebrow">02 / THE MISSION</p>
+        <h2>Understand the problem.<br /><span>Test the assumption.</span></h2>
+        <div class="section-copy">
+          <p>
+            Security work should be more than a collection of tools, techniques,
+            and claims. It should demonstrate how a problem was approached,
+            what was tested, what the evidence showed, and where the limitations
+            remain.
+          </p>
+          <p>
+            CipherNorth exists to explore that process through hands-on
+            experimentation, original tooling, technical documentation, and
+            carefully scoped security research.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="eyebrow">03 / AREAS OF FOCUS</p>
+        <h2>Where the work is directed.</h2>
+
+        <div class="focus-grid">
+          <article class="focus-card">
+            <span class="card-number">01</span>
+            <h3>Offensive Security</h3>
+            <p>
+              Adversary thinking, controlled attack simulations, security
+              testing, and the study of how weaknesses can be identified
+              and validated responsibly.
+            </p>
+          </article>
+
+          <article class="focus-card">
+            <span class="card-number">02</span>
+            <h3>Security Engineering</h3>
+            <p>
+              Building practical tools and repeatable workflows that help
+              investigate, test, and understand security problems.
+            </p>
+          </article>
+
+          <article class="focus-card">
+            <span class="card-number">03</span>
+            <h3>Research & Validation</h3>
+            <p>
+              Developing research questions, documenting methodology,
+              examining evidence, and communicating results with appropriate
+              limitations.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section principles">
+        <p class="eyebrow">04 / WORKING PRINCIPLES</p>
+        <h2>How we approach the work.</h2>
+
+        <div class="principle-list">
+          <div>
+            <span>01</span>
+            <section>
+              <h3>Authorized by design</h3>
+              <p>Experiments take place in controlled environments using fictional systems and synthetic data.</p>
+            </section>
+          </div>
+          <div>
+            <span>02</span>
+            <section>
+              <h3>Evidence over assumption</h3>
+              <p>Claims should be supported by observable evidence, repeatable tests, and clear reasoning.</p>
+            </section>
+          </div>
+          <div>
+            <span>03</span>
+            <section>
+              <h3>Document the process</h3>
+              <p>Methodology, decisions, limitations, and lessons learned matter just as much as the final result.</p>
+            </section>
+          </div>
+          <div>
+            <span>04</span>
+            <section>
+              <h3>Keep learning</h3>
+              <p>Research is iterative. Questions evolve, assumptions are challenged, and conclusions remain open to validation.</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <p class="eyebrow">05 / THE DIRECTION</p>
+        <h2>Build. Test. Understand.</h2>
+        <p>
+          CipherNorth is a developing body of technical work. The goal is
+          straightforward: produce research and engineering that can be
+          inspected, understood, and independently evaluated.
+        </p>
+        <a class="text-link" href="/research">Explore the research <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="/">CIPHER<span>NORTH</span><i>.</i></a>
+      <p>Independent cybersecurity research & engineering.</p>
+      <a href="https://github.com/CipherNorthSec/Adversary-Forge" target="_blank" rel="noreferrer">GITHUB REPOSITORY ↗</a>
+      <small>© 2026 CIPHERNORTH. BUILT WITH PURPOSE.</small>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :root {
+    --bg: #0b0c0e;
+    --panel: #111316;
+    --line: #25282d;
+    --text: #f1f1ef;
+    --muted: #999da4;
+    --red: #a8323b;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", sans-serif;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .site-header {
+    min-height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .brand {
+    font-family: "DM Mono", monospace;
+    font-size: 17px;
+    letter-spacing: 2px;
+    font-weight: 500;
+  }
+
+  .brand span { color: #aeb2b8; }
+  .brand i { color: var(--red); font-style: normal; }
+
+  nav { display: flex; gap: 30px; }
+  nav a {
+    color: var(--muted);
+    font-size: 12px;
+    transition: color .2s;
+  }
+  nav a:hover, nav a.active { color: var(--text); }
+
+  main { max-width: 1160px; margin: auto; padding: 0 7%; }
+
+  .hero { padding: 125px 0 115px; max-width: 850px; }
+
+  .eyebrow {
+    color: var(--red);
+    font: 11px "DM Mono", monospace;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+  }
+
+  h1 {
+    font-size: clamp(56px, 9vw, 104px);
+    line-height: .98;
+    letter-spacing: -6px;
+    margin: 0 0 35px;
+  }
+
+  h1 span, h2 span { color: var(--red); }
+
+  .hero-copy {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.9;
+  }
+
+  .section {
+    padding: 85px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  h2 {
+    font-size: clamp(34px, 5vw, 54px);
+    letter-spacing: -2px;
+    line-height: 1.12;
+    margin: 0 0 32px;
+  }
+
+  .section-copy { max-width: 760px; }
+  .section-copy p, .closing > p:not(.eyebrow) {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 15px;
+  }
+
+  .focus-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 45px;
+  }
+
+  .focus-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    padding: 30px;
+    min-height: 250px;
+  }
+
+  .card-number, .principle-list > div > span {
+    color: var(--red);
+    font: 11px "DM Mono", monospace;
+  }
+
+  h3 { font-size: 18px; margin: 27px 0 14px; }
+  .focus-card p, .principle-list p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .principle-list { margin-top: 45px; }
+  .principle-list > div {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .principle-list h3 { margin: 0 0 8px; }
+  .principle-list p { margin: 0; max-width: 650px; }
+
+  .closing {
+    border-top: 1px solid var(--line);
+    padding: 90px 0 110px;
+    max-width: 760px;
+  }
+
+  .closing h2 { margin-bottom: 20px; }
+  .closing > p:not(.eyebrow) { max-width: 650px; margin-bottom: 30px; }
+
+  .text-link {
+    color: var(--text);
+    font: 12px "DM Mono", monospace;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--red);
+    padding-bottom: 8px;
+  }
+  .text-link span { color: var(--red); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 35px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  footer p, footer > a:not(.brand), footer small {
+    color: var(--muted);
+    font: 10px "DM Mono", monospace;
+    letter-spacing: 1px;
+  }
+
+  footer small { width: 100%; }
+
+  @media (max-width: 700px) {
+    .site-header { padding: 22px 6%; align-items: flex-start; gap: 22px; flex-direction: column; }
+    nav { gap: 16px; flex-wrap: wrap; }
+    main { padding: 0 6%; }
+    .hero { padding: 90px 0; }
+    h1 { letter-spacing: -3px; }
+    .focus-grid { grid-template-columns: 1fr; }
+    .principle-list > div { grid-template-columns: 42px 1fr; }
+    footer { padding: 30px 6%; }
+  }
+</style>
